@@ -1,0 +1,20 @@
+{
+  "dealer": "holdem",
+  "table": "Hold'em",
+  "name": "Black beach bikini",
+  "body": "mh_d1",
+  "mesh": "dealers/outfits/meshes/holdem_bikini.json",
+  "bareSkin": true,
+  "pieces": {
+    "BikiniTop": {
+      "color": "#17161b",
+      "roughness": 0.62,
+      "sheen": 0.5
+    },
+    "BikiniBottom": {
+      "color": "#17161b",
+      "roughness": 0.62,
+      "sheen": 0.5
+    }
+  }
+}

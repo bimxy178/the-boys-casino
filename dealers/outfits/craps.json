@@ -1,0 +1,20 @@
+{
+  "dealer": "craps",
+  "table": "Craps",
+  "name": "Navy beach bikini",
+  "body": "mh_d5",
+  "mesh": "dealers/outfits/meshes/craps_bikini.json",
+  "bareSkin": true,
+  "pieces": {
+    "BikiniTop": {
+      "color": "#25336f",
+      "roughness": 0.5,
+      "sheen": 0.5
+    },
+    "BikiniBottom": {
+      "color": "#25336f",
+      "roughness": 0.5,
+      "sheen": 0.5
+    }
+  }
+}

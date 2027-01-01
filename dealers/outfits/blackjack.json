@@ -1,0 +1,20 @@
+{
+  "dealer": "blackjack",
+  "table": "Blackjack",
+  "name": "Lilac beach bikini",
+  "body": "mh_d0",
+  "mesh": "dealers/outfits/meshes/blackjack_bikini.json",
+  "bareSkin": true,
+  "pieces": {
+    "BikiniTop": {
+      "color": "#a88bd4",
+      "roughness": 0.5,
+      "sheen": 0.5
+    },
+    "BikiniBottom": {
+      "color": "#a88bd4",
+      "roughness": 0.5,
+      "sheen": 0.5
+    }
+  }
+}
